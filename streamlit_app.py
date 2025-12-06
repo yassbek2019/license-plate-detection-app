@@ -14,7 +14,7 @@ try:
 
     st.subheader("📊 Statistiques")
     st.write("Nombre total de détections :", len(df))
-    st.write("Nombre de plaques uniques :", df['plate'].nunique())
+    st.write("Nombre de plaques uniques :", df['plates'].nunique())
 
 except Exception as e:
     st.warning("Aucun fichier CSV trouvé dans le dépôt.")
